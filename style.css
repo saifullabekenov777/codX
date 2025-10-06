@@ -1,0 +1,396 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.container {
+  width: 80%;
+  margin: auto;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 0 43px 0;
+  .nav1 {
+    gap: 25px;
+    padding-right: 40%;
+    ul {
+      display: flex;
+      list-style: none;
+    }
+    ul a {
+      text-decoration: none;
+      padding-right: 48px;
+    }
+  }
+  .div1 {
+    display: flex;
+    align-items: center;
+  }
+  .div2 {
+    display: flex;
+    gap: 19px;
+    align-items: center;
+    margin-right: 47px;
+  }
+  button {
+    border-radius: 20px;
+    padding: 11px 15px 15px 15px;
+    background-color: rgba(47, 47, 47, 1);
+    color: white;
+  }
+}
+.section-one {
+  .sdiv1 {
+    display: flex;
+  }
+  .sdiv2 {
+    width: 600px;
+    height: 250px;
+    padding: 180px 0 310px;
+    h6 {
+      color: rgba(130, 203, 172, 1);
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 13px;
+      line-height: 14px;
+      letter-spacing: 0.48px;
+    }
+    h2 {
+      font-size: 64px;
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      line-height: 64px;
+      letter-spacing: 0.48px;
+    }
+    p {
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 17px;
+      line-height: 26px;
+      letter-spacing: 0.48px;
+    }
+  }
+  img {
+    padding: 50px 0 180px;
+  }
+}
+.section-two {
+  padding: 41px 0;
+}
+.section-three {
+  padding: 87px 0 96px 0;
+  .sdiv3 {
+    text-align: center;
+    h1 {
+      padding: 20px;
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 64px;
+      line-height: 64px;
+      letter-spacing: 0.48px;
+      text-align: center;
+    }
+  }
+  .button {
+    width: 179px;
+    height: 50px;
+    margin-top: 60px;
+    border-radius: 25px;
+  }
+  .u {
+    background-color: rgba(47, 47, 47, 1);
+  }
+  .ssdiv3 {
+    display: flex;
+  }
+  .ssddiv3 {
+    width: 552px;
+    height: 395px;
+    padding-top: 64px;
+    h6 {
+      padding-bottom: 16px;
+      color: rgba(255, 127, 150, 1);
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 18px;
+      letter-spacing: 0.48px;
+    }
+    p {
+      padding-top: 16px;
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 17px;
+      line-height: 26px;
+      letter-spacing: 0.48px;
+    }
+    h2 {
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 36px;
+      line-height: 36px;
+      letter-spacing: 0.48px;
+    }
+  }
+}
+.section-four {
+  .fdiv {
+    display: flex;
+    .fdiv2 {
+      width: 600px;
+      height: 450px;
+      left: 600px;
+      padding: 62px 0 138px 48px;
+      h2 {
+        font-family: Outfit;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 35px;
+        line-height: 36px;
+        letter-spacing: 0.48px;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-family: Outfit;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 48px;
+        line-height: 48px;
+        letter-spacing: 0.48px;
+      }
+      p {
+        padding-top: 38px;
+        font-family: Outfit;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: 0.48px;
+      }
+      button {
+        font-family: Outfit;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 15px;
+        line-height: 16px;
+        letter-spacing: 0.48px;
+        text-align: center;
+        padding: 12px 40px;
+        background-color: rgba(47, 47, 47, 1);
+        color: white;
+        justify-content: end;
+        margin: 10px 0 0 350px;
+      }
+    }
+  }
+  .fdiv1 {
+    display: flex;
+    padding: 84px 0 185px 0;
+    .fdiv3 {
+      width: 585;
+      height: 615;
+      opacity: 1;
+      padding: 64px 90px 64px 64px;
+      button {
+        font-family: Outfit;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        line-height: 18px;
+        letter-spacing: 0.48px;
+        padding: 6px 20px 11px 20px;
+        border-radius: 20px;
+        border: none;
+      }
+      .a {
+        background-color: rgba(130, 203, 172, 1);
+        color: white;
+      }
+      .b {
+        background-color: rgba(255, 127, 150, 1);
+        color: white;
+      }
+      .c {
+        background-color: rgba(234, 215, 27, 1);
+      }
+      h3 {
+        font-family: Outfit;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 35px;
+        line-height: 36px;
+        letter-spacing: 0.48px;
+      }
+      P {
+        font-family: Outfit;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: 0.48px;
+        padding: 13px 0 32px 0;
+      }
+    }
+  }
+}
+.section-six {
+  h1 {
+    font-family: Outfit;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 63px;
+    line-height: 64px;
+    letter-spacing: 0.48px;
+    text-align: center;
+    padding: 101px 0 56px 0;
+  }
+  .sdiv {
+    display: flex;
+    gap: 63px;
+  }
+  button {
+    font-family: Outfit;
+    background-color: rgba(47, 47, 47, 1);
+    color: white;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.48px;
+    text-align: center;
+    padding: 12px 40px 16px 40px;
+    margin: 64px 531px 0 531px;
+  }
+}
+.section-seven {
+  h1 {
+    padding-top: 95px;
+    font-family: Outfit;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 63px;
+    line-height: 64px;
+    letter-spacing: 0.48px;
+    text-align: center;
+  }
+  .sediv {
+    margin: 16px 64px 64px 64px;
+    img {
+      padding: 0 22px 40px 0;
+    }
+  }
+  button {
+    padding: 12px 40px 16px 40px;
+    margin: 0 531px 0 531px;
+    background-color: rgba(47, 47, 47, 1);
+    color: white;
+    font-family: Outfit;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.48px;
+    text-align: center;
+    margin-bottom: 55px;
+  }
+  h2 {
+    font-family: Outfit;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 64px;
+    line-height: 64px;
+    letter-spacing: 0.48px;
+  }
+}
+footer {
+  .fdiv {
+    display: flex;
+    margin: 96px 64px 25px 64px;
+  }
+  .fdiv1 {
+    h3 {
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 20px;
+      line-height: 20px;
+      letter-spacing: 0.48px;
+    }
+    h1 {
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 35px;
+      line-height: 28.8px;
+      letter-spacing: 0.48px;
+    }
+    p {
+      padding: 45px 0 19px 0;
+      padding-right: 120px;
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 20px;
+      line-height: 20px;
+      letter-spacing: 0.48px;
+    }
+  }
+  .fdiv2 {
+    p {
+      padding: 17px 0 61px 0;
+      padding-right: 90px;
+      padding-bottom: 120px;
+    }
+  }
+  .fdiv3 {
+    P {
+      padding: 17px 0 61px;
+      padding-right: 150px;
+    }
+  }
+  .fdiv4 {
+    padding-bottom: 120px;
+    p {
+      padding: 16px 0;
+      padding-right: 150px;
+    }
+    input {
+      background-color: rgba(246, 246, 246, 1);
+      border-radius: 15px;
+      border: none;
+      padding: 12px 32px;
+    }
+    button {
+      background-color: black;
+      color: white;
+      padding: 11px 23px 12px 23px;
+      border-radius: 20px;
+    }
+  }
+  .u {
+    display: flex;
+    justify-content: space-between;
+    .u1 {
+      font-family: Outfit;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 15px;
+      line-height: 16px;
+      letter-spacing: 0.48px;
+      padding-bottom: 47px;
+
+      .ul {
+        color: rgba(255, 127, 150, 1);
+      }
+    }
+  }
+}
